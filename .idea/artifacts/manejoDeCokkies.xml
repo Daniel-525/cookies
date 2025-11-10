@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="manejoDeCokkies">
+    <output-path>$PROJECT_DIR$/out/artifacts/manejoDeCokkies</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="manejoDeCokkies" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="manejoDeCokkies/web/Web" />
+    </root>
+  </artifact>
+</component>
